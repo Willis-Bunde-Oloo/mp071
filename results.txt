@@ -1,0 +1,9 @@
+Rows used: 365
+Slope(MW per C): 12.2684
+Intercept (MW): 492.7341
+R squared (line): 0.7917
+R squared (quadratic): 0.7917
+18 C: 713.6 MW 
+24 C: 787.2 MW 
+30 C: 860.8 MW 
+45 C: 1044.8 MW (outside data range,do not trust)
